@@ -1,0 +1,4 @@
+-keep class com.geminisplit.app.shizuku.** { *; }
+-keep class com.geminisplit.app.IVirtualDisplayService** { *; }
+-keep class rikka.shizuku.** { *; }
+-keep class org.lsposed.hiddenapibypass.** { *; }

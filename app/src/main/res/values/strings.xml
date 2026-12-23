@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DualSplit</string>
+    <string name="pane_title_default">Chọn ứng dụng</string>
+    <string name="pane_left_default">Cột trái</string>
+    <string name="pane_right_default">Cột phải</string>
+    <string name="search_apps_hint">Tìm ứng dụng…</string>
+    <string name="accessibility_service_label">DualSplit – Chia đôi màn hình</string>
+    <string name="accessibility_service_desc">Hỗ trợ mở hai ứng dụng cạnh nhau ở chế độ chia đôi màn hình gốc của Android khi thiết bị không dùng Shizuku.</string>
+    <string name="shizuku_connected">Shizuku</string>
+    <string name="shizuku_no_perm">Cấp quyền</string>
+    <string name="shizuku_off">Bật Shizuku</string>
+    <string name="shizuku_missing">Cần Shizuku</string>
+    <string name="banner_missing">Chưa cài Shizuku. Cài Shizuku để nhúng 2 app chạy sống cùng lúc, hoặc chạm app để mở ở chế độ chia đôi màn hình Android.</string>
+    <string name="banner_not_running">Shizuku chưa chạy. Mở Shizuku để khởi động, sau đó quay lại đây — hoặc chạm app để mở chế độ dự phòng.</string>
+    <string name="banner_no_perm">Shizuku đang chạy! Chạm để cấp quyền nhúng ứng dụng trực tiếp vào 2 cột.</string>
+</resources>
